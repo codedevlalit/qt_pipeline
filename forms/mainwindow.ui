@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <widget class="QWidget" name="centralWidget">
+   <layout class="QVBoxLayout" name="verticalLayout">
+    <widget class="GStreamerWidget" name="gstreamerWidget"/>
+   </layout>
+  </widget>
+  <menuBar class="QMenuBar" name="menuBar"/>
+  <statusBar class="QStatusBar" name="statusBar"/>
+ </widget>
+ <customwidgets>
+  <customwidget>
+   <class>GStreamerWidget</class>
+   <extends>QWidget</extends>
+   <header>headers/gstreamerwidget.h</header>
+  </customwidget>
+ </customwidgets>
+ <resources/>
+ <connections/>
+</ui>
