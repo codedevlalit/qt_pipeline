@@ -1,0 +1,4 @@
+/home/codedev/setup/new_QT/build/CMakeFiles/video_app.dir
+/home/codedev/setup/new_QT/build/CMakeFiles/edit_cache.dir
+/home/codedev/setup/new_QT/build/CMakeFiles/rebuild_cache.dir
+/home/codedev/setup/new_QT/build/CMakeFiles/video_app_autogen.dir
