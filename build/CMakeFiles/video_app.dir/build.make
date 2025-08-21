@@ -108,9 +108,11 @@ video_app_EXTERNAL_OBJECTS =
 video_app: CMakeFiles/video_app.dir/video_app_autogen/mocs_compilation.cpp.o
 video_app: CMakeFiles/video_app.dir/main.cpp.o
 video_app: CMakeFiles/video_app.dir/build.make
-video_app: /usr/lib/x86_64-linux-gnu/libQt5Widgets.so.5.15.3
-video_app: /usr/lib/x86_64-linux-gnu/libQt5Gui.so.5.15.3
-video_app: /usr/lib/x86_64-linux-gnu/libQt5Core.so.5.15.3
+video_app: /usr/lib/x86_64-linux-gnu/libQt6Widgets.so.6.2.4
+video_app: /usr/lib/x86_64-linux-gnu/libQt6Gui.so.6.2.4
+video_app: /usr/lib/x86_64-linux-gnu/libQt6Core.so.6.2.4
+video_app: /usr/lib/x86_64-linux-gnu/libGLX.so
+video_app: /usr/lib/x86_64-linux-gnu/libOpenGL.so
 video_app: CMakeFiles/video_app.dir/link.txt
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --bold --progress-dir=/home/codedev/setup/new_QT/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Linking CXX executable video_app"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/video_app.dir/link.txt --verbose=$(VERBOSE)

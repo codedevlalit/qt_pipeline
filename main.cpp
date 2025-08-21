@@ -83,7 +83,23 @@ private:
                     GstMapInfo map;
                     gst_buffer_map(buffer, &map, GST_MAP_READ);
 
-                    QImage image(map.data, width, height, QImage::Format_RGB888);
+                    // Handle RGBA8888 and BGRA8888 formats
+                    QImage::Format imageFormat = QImage::Format_Invalid;
+                    const gchar *format = gst_structure_get_string(s, "format");
+                    if (g_strcmp0(format, "RGBA") == 0) {
+                        imageFormat = QImage::Format_RGBA8888;
+                    } else if (g_strcmp0(format, "BGRA") == 0) {
+                        imageFormat = QImage::Format_ARGB32;
+                    } else if (g_strcmp0(format, "RGB") == 0) {
+                        imageFormat = QImage::Format_RGB888;
+                    } else {
+                        emit errorOccurred("Unsupported pixel format");
+                        gst_buffer_unmap(buffer, &map);
+                        gst_sample_unref(sample);
+                        break;
+                    }
+
+                    QImage image(map.data, width, height, QImage::Format(imageFormat));
                     emit frameReady(image.copy());
 
                     gst_buffer_unmap(buffer, &map);
